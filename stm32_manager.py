@@ -159,7 +159,7 @@ def resolve_target_bin_by_gas(selected_bin_path: str, flash_kb: Optional[int]):
 
     want_tftp = flash_kb > FLASH_KB_THRESHOLD
     base_root = TFTP_ROOT if want_tftp else GENERAL_ROOT
-    chosen_kind = "TFTP 376V" if want_tftp else "일반 360V"
+    chosen_kind = "TFTP 379V" if want_tftp else "일반 362V"
 
     sp = os.path.abspath(selected_bin_path)
     gas_key = key_from_filename(sp)
